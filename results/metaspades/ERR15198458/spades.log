@@ -1,0 +1,113 @@
+Command line: /opt/anaconda3/envs/cancer_microbiome/bin/metaspades.py	-1	/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz	-2	/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz	-o	/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458	-t	4	-m	10	
+
+System information:
+  SPAdes version: 4.3.0
+  Python version: 3.11.18
+  OS: macOS-27.0-arm64-arm-64bit
+
+Output dir: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458
+Mode: read error correction and assembling
+Debug mode is turned OFF
+
+Dataset parameters:
+  Metagenomic mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz']
+      right reads: ['/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Read error correction parameters:
+  Iterations: 1
+  PHRED offset will be auto-detected
+  Corrected reads will be compressed
+Assembly parameters:
+  k: [21, 33, 55]
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458/tmp
+  Threads: 4
+  Memory limit (in Gb): 10
+
+
+======= SPAdes pipeline started. Log can be found here: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458/spades.log
+
+/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz: max reads length: 150
+/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz: max reads length: 150
+
+Reads length: 150
+
+
+===== Before start started. 
+
+
+===== Read error correction started. 
+
+
+===== Read error correction started. 
+
+
+== Running: /opt/anaconda3/envs/cancer_microbiome/bin/spades-hammer /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458/corrected/configs/config.info
+
+  0:00:00.000     1M / 5M    INFO    General                 (main.cpp                  :  76)   Starting BayesHammer, built from N/A, git revision N/A
+  0:00:00.000     1M / 5M    INFO    General                 (main.cpp                  :  77)   Loading config from "/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458/corrected/configs/config.info"
+  0:00:00.001     1M / 5M    INFO    General                 (main.cpp                  :  79)   Maximum # of threads to use (adjusted due to OMP capabilities): 4
+  0:00:00.001     1M / 5M    WARN    General                 (memory_limit.cpp          :  53)   Failed to limit memory to 10 Gb, setrlimit(2) call failed, errno = 22 (Invalid argument). Watch your memory consumption!
+  0:00:00.001     1M / 5M    INFO    General                 (main.cpp                  :  87)   Trying to determine PHRED offset
+  0:00:00.001     1M / 5M    INFO    General                 (main.cpp                  :  93)   Determined value is 33
+  0:00:00.001     1M / 5M    INFO    General                 (hammer_tools.cpp          :  40)   Hamming graph threshold tau=1, k=21, subkmer positions = [ 0 10 ]
+  0:00:00.001     1M / 5M    INFO    General                 (main.cpp                  : 114)   Size of aux. kmer data 24 bytes
+     === ITERATION 0 begins ===
+  0:00:00.001     1M / 5M    INFO   K-mer Counting           (kmer_data.cpp             : 284)   Estimating k-mer count
+  0:00:00.004    65M / 69M   INFO   K-mer Counting           (kmer_data.cpp             : 289)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz"
+  0:00:11.715    65M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 298)   Processed 5492851 reads
+  0:00:11.715    65M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 289)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz"
+  0:00:23.338    65M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 298)   Processed 10985702 reads
+  0:00:23.338    65M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 303)   Total 10985702 reads processed
+  0:00:23.383    65M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 306)   Estimated 623073654 distinct kmers
+  0:00:23.383     1M / 70M   INFO   K-mer Counting           (kmer_data.cpp             : 310)   Filtering singleton k-mers
+  0:00:23.531  2599M / 2666M INFO   K-mer Counting           (kmer_data.cpp             : 316)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz"
+  0:01:39.476  2599M / 2666M INFO   K-mer Counting           (kmer_data.cpp             : 325)   Processed 5492851 reads
+  0:01:39.476  2599M / 2666M INFO   K-mer Counting           (kmer_data.cpp             : 316)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz"
+  0:02:54.929  2599M / 2666M INFO   K-mer Counting           (kmer_data.cpp             : 325)   Processed 10985702 reads
+  0:02:54.929  2599M / 2666M INFO   K-mer Counting           (kmer_data.cpp             : 330)   Total 10985702 reads processed
+  0:02:54.929  2599M / 2666M INFO    General                 (kmer_index_builder.hpp    : 308)   Splitting kmer instances into 16 files using 4 threads. This might take a while.
+  0:02:54.930  2599M / 2666M INFO    General                 (file_limit.hpp            :  43)   Open file limit set to 2560
+  0:02:54.930  2599M / 2666M INFO    General                 (kmer_splitter.hpp         :  96)   Memory available for splitting buffers: 7.15828e+08 Gb
+  0:02:54.930  2599M / 2666M INFO    General                 (kmer_splitter.hpp         : 104)   Using cell size of 4194304
+  0:02:54.931  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             :  98)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R1.fastq.gz"
+  0:03:01.003  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 835279 reads
+  0:03:06.735  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 1665992 reads
+  0:03:12.768  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 2499918 reads
+  0:03:18.852  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 3339291 reads
+  0:03:24.746  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 4173839 reads
+  0:03:30.643  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 5008276 reads
+  0:03:34.088  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 5492851 reads
+  0:03:34.088  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             :  98)   Processing "/Users/honey/Documents/Cancer_Microbiome_Project/results/host_filtered/ERR15198458_R2.fastq.gz"
+  0:03:40.076  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 6353496 reads
+  0:03:58.157  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 8937806 reads
+  0:04:12.516  4903M / 4903M INFO   K-mer Splitting          (kmer_data.cpp             : 113)   Total 10985702 reads processed
+  0:04:12.528  2599M / 2599M INFO    General                 (kmer_index_builder.hpp    : 314)   Starting k-mer counting.
+  0:04:28.372  2599M / 2599M INFO    General                 (kmer_index_builder.hpp    : 325)   K-mer counting done. There are 309490008 kmers in total.
+  0:04:28.413     3M / 37M   INFO   K-mer Index Building     (kmer_index_builder.hpp    : 460)   Building perfect hash indices
+  0:04:39.530   233M / 412M  INFO   K-mer Index Building     (kmer_index_builder.hpp    : 496)   Index built. Total 309490008 kmers, 223545144 bytes occupied (5.77841 bits per kmer).
+  0:04:39.530   233M / 412M  INFO   K-mer Counting           (kmer_data.cpp             : 355)   Arranging kmers in hash map order
+  0:04:44.558  4961M / 5135M INFO    General                 (main.cpp                  : 149)   Clustering Hamming graph.
+  0:09:43.225  4961M / 5135M INFO    General                 (main.cpp                  : 156)   Extracting clusters:
+  0:09:43.225  4961M / 5135M INFO    General                 (concurrent_dsu.cpp        :  19)   Connecting to root
+  0:09:43.618  4961M / 5135M INFO    General                 (concurrent_dsu.cpp        :  35)   Calculating counts
+Ctrl + C pressed, killing jobs...
+
+SPAdes log can be found here: /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198458/spades.log
+
+Thank you for using metaSPAdes! If you use it in your research, please cite:
+
+  Nurk, S., Meleshko, D., Korobeynikov, A. and Pevzner, P.A., 2017. metaSPAdes: a new versatile metagenomic assembler. Genome research, 27(5), pp.824-834.
+  doi.org/10.1101/gr.213959.116
+

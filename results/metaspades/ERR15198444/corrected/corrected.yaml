@@ -1,0 +1,9 @@
+- "left reads":
+  - "/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198444/corrected/ERR15198444_R1.fastq00.0_0.cor.fastq.gz"
+  "number": !!int "1"
+  "orientation": "fr"
+  "right reads":
+  - "/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198444/corrected/ERR15198444_R2.fastq00.0_0.cor.fastq.gz"
+  "single reads":
+  - "/Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198444/corrected/ERR15198444_R_unpaired00.0_0.cor.fastq.gz"
+  "type": "paired-end"

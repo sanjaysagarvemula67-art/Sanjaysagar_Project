@@ -1,0 +1,17 @@
+10128043 reads; of these:
+  10128043 (100.00%) were paired; of these:
+    10125424 (99.97%) aligned concordantly 0 times
+    2123 (0.02%) aligned concordantly exactly 1 time
+    496 (0.00%) aligned concordantly >1 times
+    ----
+    10125424 pairs aligned concordantly 0 times; of these:
+      100 (0.00%) aligned discordantly 1 time
+    ----
+    10125324 pairs aligned 0 times concordantly or discordantly; of these:
+      20250648 mates make up the pairs; of these:
+        20250005 (100.00%) aligned 0 times
+        63 (0.00%) aligned exactly 1 time
+        580 (0.00%) aligned >1 times
+0.03% overall alignment rate
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 20249446 reads

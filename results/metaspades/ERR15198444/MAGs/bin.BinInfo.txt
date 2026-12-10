@@ -1,0 +1,12 @@
+BinNum	NumContigs	TotalLength	LengthWeightedAvgCoveage	FileName
+1	288	1022962	5.77458	results/metaspades/ERR15198444/MAGs/bin.1.fa
+2	88	4311945	19.3744	results/metaspades/ERR15198444/MAGs/bin.2.fa
+3	217	854197	6.92685	results/metaspades/ERR15198444/MAGs/bin.3.fa
+4	347	1543429	6.47285	results/metaspades/ERR15198444/MAGs/bin.4.fa
+5	763	14822135	12.4416	results/metaspades/ERR15198444/MAGs/bin.5.fa
+6	291	2111660	7.93588	results/metaspades/ERR15198444/MAGs/bin.6.fa
+7	53	262026	7.85105	results/metaspades/ERR15198444/MAGs/bin.7.fa
+8	275	1230870	6.62839	results/metaspades/ERR15198444/MAGs/bin.8.fa
+9	40	2569856	16.7972	results/metaspades/ERR15198444/MAGs/bin.9.fa
+10	299	1036255	6.22125	results/metaspades/ERR15198444/MAGs/bin.10.fa
+11	179	692700	5.97138	results/metaspades/ERR15198444/MAGs/bin.11.fa

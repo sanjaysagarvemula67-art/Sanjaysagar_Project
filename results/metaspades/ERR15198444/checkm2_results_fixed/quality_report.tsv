@@ -1,0 +1,12 @@
+Name	Completeness	Contamination	Completeness_Model_Used	Translation_Table_Used	Coding_Density	Contig_N50	Average_Gene_Length	Genome_Size	GC_Content	Total_Coding_Sequences	Total_Contigs	Max_Contig_Length	Additional_Notes
+bin.1	25.81	0.3	Neural Network (Specific Model)	11	0.0	3465	257.0543572044866	1022962	0.41	1159	288	8583	None
+bin.10	33.64	3.8	Neural Network (Specific Model)	11	0.0	3416	247.06797706797707	1036255	0.58	1221	299	7408	None
+bin.11	34.5	0.0	Neural Network (Specific Model)	11	0.0	3883	256.30555555555554	692700	0.41	792	179	10364	None
+bin.2	88.53	1.01	Neural Network (Specific Model)	11	0.0	83348	377.9944879605454	4311945	0.41	3447	88	328772	None
+bin.3	31.36	1.3	Neural Network (Specific Model)	11	0.0	3962	277.1470911086718	854197	0.6	911	217	18902	None
+bin.4	53.34	0.07	Neural Network (Specific Model)	11	0.0	4630	291.071201525747	1543429	0.56	1573	347	16265	None
+bin.5	97.79	97.9	Neural Network (Specific Model)	11	0.0	37877	372.26053767009626	14822135	0.43	12052	763	314465	None
+bin.6	81.11	0.24	Neural Network (Specific Model)	11	0.0	8690	300.45791245791247	2111660	0.43	2079	291	28744	None
+bin.7	4.92	0.0	Neural Network (Specific Model)	11	0.0	5281	233.73374613003097	262026	0.33	323	53	13972	None
+bin.8	55.47	0.48	Neural Network (Specific Model)	11	0.0	4727	282.41745283018867	1230870	0.56	1272	275	13025	None
+bin.9	56.55	0.38	Neural Network (Specific Model)	11	0.0	103578	399.5192893401015	2569856	0.48	1970	40	234092	None

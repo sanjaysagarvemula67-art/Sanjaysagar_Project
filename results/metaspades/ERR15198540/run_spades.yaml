@@ -1,0 +1,170 @@
+- STAGE: Before start
+  args: []
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Before_start_ANJVKCNTHM2V019VWE5G2ZOA1FW3VE9X
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: before_start
+- STAGE: Read error correction
+  args: []
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Read_error_correction_BU2BT73UHT5E6KYU3H39XJJNVY9C6TOQ
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: ec_start
+- STAGE: Read error correction
+  args:
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/corrected/configs/config.info
+  config_dir: corrected
+  del_after:
+  - tmp/hammer_bpeciozf
+  job_uuid: SPAdes_Read_error_correction_VGLG4A06EUF8YNGUV62XS7IG7HWEGBMY
+  mpi_support: false
+  output_files:
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/corrected/corrected.yaml
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/spades-hammer
+  short_name: ec_runtool
+- STAGE: corrected reads compression
+  args:
+  - /opt/anaconda3/envs/cancer_microbiome/share/spades/spades_pipeline/supplemetary/compress_all.py
+  - --input_file
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/corrected/corrected.yaml
+  - --ext_python_modules_home
+  - /opt/anaconda3/envs/cancer_microbiome/share/spades
+  - --max_threads
+  - '2'
+  - --output_dir
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/corrected
+  - --gzip_output
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_corrected_reads_compression_LTB8JS4ZOS607KLTMVHE6E41LMJNUZD9
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/python3
+  short_name: ec_compress
+- STAGE: Read error correction
+  args: []
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Read_error_correction_SY68SVJ7AOUK0TRATFUU1CFWAVB5U9X4
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: ec_finish
+- STAGE: Assembling
+  args: []
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Assembling_Y7IUPSOD1PS6YGPIJAXYL9QWQ6I2KL7M
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: as_start
+- STAGE: K21
+  args:
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K21/configs/config.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K21/configs/mda_mode.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K21/configs/meta_mode.info
+  config_dir: K21
+  del_after: []
+  job_uuid: SPAdes_K21_2IPYU49AQMXBG29VHM7623G89EEIRSFY
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/spades-core
+  short_name: k21
+- STAGE: K33
+  args:
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K33/configs/config.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K33/configs/mda_mode.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K33/configs/meta_mode.info
+  config_dir: K33
+  del_after: []
+  job_uuid: SPAdes_K33_9AJTCWDB0WE8D7YHWV9FL9IWS3PP1XHI
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/spades-core
+  short_name: k33
+- STAGE: K55
+  args:
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/configs/config.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/configs/mda_mode.info
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/configs/meta_mode.info
+  config_dir: K55
+  del_after: []
+  job_uuid: SPAdes_K55_FW19I5BP8EHFZFK6DH9GBBWR40VJWF2I
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/spades-core
+  short_name: k55
+- STAGE: Copy files
+  args:
+  - /opt/anaconda3/envs/cancer_microbiome/share/spades/spades_pipeline/supplemetary/copy_files.py
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/before_rr.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/before_rr.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/assembly_graph_after_simplification.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/assembly_graph_after_simplification.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/final_contigs.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/contigs.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/first_pe_contigs.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/first_pe_contigs.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/strain_graph.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/strain_graph.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/scaffolds.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/scaffolds.fasta
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/scaffolds.paths
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/scaffolds.paths
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/assembly_graph_with_scaffolds.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/assembly_graph_with_scaffolds.gfa
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/assembly_graph.fastg
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/assembly_graph.fastg
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/K55/final_contigs.paths
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/contigs.paths
+  config_dir: ''
+  del_after:
+  - .bin_reads
+  - tmp/spades_60jpagba
+  job_uuid: SPAdes_Copy_files_ABHKA25I7S7PITZ4B6VLHC9FAXYEQJ18
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/python3
+  short_name: copy_files
+- STAGE: Assembling
+  args: []
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Assembling_SQ4Y6D1C7MS8CN6OJFSL38O1S98QKDHH
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: as_finish
+- STAGE: Breaking scaffolds
+  args:
+  - /opt/anaconda3/envs/cancer_microbiome/share/spades/spades_pipeline/supplemetary/breaking_scaffolds_script.py
+  - --result_scaffolds_filename
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/scaffolds.fasta
+  - --misc_dir
+  - /Users/honey/Documents/Cancer_Microbiome_Project/results/metaspades/ERR15198540/misc
+  - --threshold_for_breaking_scaffolds
+  - '3'
+  config_dir: ''
+  del_after: []
+  job_uuid: SPAdes_Breaking_scaffolds_WU1GL2OT3MTWIOU8W57IIO1SOV23RHLY
+  mpi_support: false
+  output_files: []
+  path: /opt/anaconda3/envs/cancer_microbiome/bin/python3
+  short_name: bs
+- STAGE: Terminate
+  args: []
+  config_dir: ''
+  del_after:
+  - configs
+  job_uuid: SPAdes_Terminate_8XVTZGC2GLGU14CLI92NCSTSVSHFB6RC
+  mpi_support: false
+  output_files: []
+  path: 'true'
+  short_name: terminate
